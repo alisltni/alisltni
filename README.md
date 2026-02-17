@@ -1,16 +1,31 @@
-## Hi there 👋
+# Ali Soltani
 
-<!--
-**alisltni/alisltni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am a Master's student in Electrical Engineering with a focus on Reinforcement Learning, Edge Computing, and Optimization. My work centers on learning-based decision systems, distributed intelligence, and optimization in networked environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+* Reinforcement Learning
+* Edge AI and Edge Computing
+* Federated Learning
+* Multi-Agent Systems
+* Graph Neural Networks
+* Resource Allocation
+* Distributed and Intelligent Systems
+
+## Skills
+
+**Programming Languages**
+Python, C/C++, MATLAB, Verilog
+
+**ML / AI Frameworks**
+PyTorch, TensorFlow, PySpark, NumPy, pandas
+
+**Tools & Platforms**
+OMNeT++, Wireshark, LaTeX
+
+**Hardware**
+CUDA, FPGA, ARM Microcontrollers
+
+
