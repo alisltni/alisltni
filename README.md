@@ -16,16 +16,16 @@ I am a Master's student in Electrical Engineering with a focus on Reinforcement 
 
 ## Skills
 
-**Programming Languages**
+**Programming Languages:**
 Python, C/C++, MATLAB, Verilog
 
-**ML / AI Frameworks**
+**ML / AI Frameworks:**
 PyTorch, TensorFlow, PySpark, NumPy, pandas
 
-**Tools & Platforms**
+**Tools & Platforms:**
 OMNeT++, Wireshark, LaTeX
 
-**Hardware**
+**Hardware:**
 CUDA, FPGA, ARM Microcontrollers
 
 
