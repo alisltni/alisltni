@@ -2,12 +2,12 @@
 
 ## About Me
 
-I am a Master's student in Electrical Engineering with a focus on Reinforcement Learning, Edge Computing, and Optimization. My work centers on learning-based decision systems, distributed intelligence, and optimization in networked environments.
+I am a Master's student in Electrical Engineering with a focus on Edge Computing, Reinforcement Learning, and Optimization. My work centers on learning-based decision systems, distributed intelligence, and optimization in networked environments.
 
 ## Research Interests
 
 * Edge AI and Edge Computing
-* * Reinforcement Learning
+* Reinforcement Learning
 * Federated Learning
 * Graph Neural Networks
 * Resource Allocation
