@@ -6,13 +6,11 @@ I am a Master's student in Electrical Engineering with a focus on Reinforcement 
 
 ## Research Interests
 
-* Reinforcement Learning
 * Edge AI and Edge Computing
+* * Reinforcement Learning
 * Federated Learning
-* Multi-Agent Systems
 * Graph Neural Networks
 * Resource Allocation
-* Distributed and Intelligent Systems
 
 ## Skills
 
